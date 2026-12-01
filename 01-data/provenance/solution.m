@@ -1,4 +1,4 @@
-% copy the data from https://github.com/CPernet/ReproducibleQuantitativeDataScience/blob/main/provenance/ProvenanceInPractice.ipynb
+% copy the data from https://github.com/CPernet/ReproducibleQuantitativeDataScience/blob/main/01-data/provenance/ProvenanceInPractice.ipynb
 
 icecream = [
   0	  12.510660	1.355382

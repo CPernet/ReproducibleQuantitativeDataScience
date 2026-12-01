@@ -35,7 +35,7 @@ A csv file with ice cream count and temperatures
 [...]
 
 EOF
-cp /c/Users/adm-cyril/Downloads/ReproducibleQuantitativeDataScience/provenance/MelsIceCreamHabits.csv /c/Users/adm-cyril/Downloads/MelsIceCream/data.csv
+cp /c/Users/adm-cyril/Downloads/ReproducibleQuantitativeDataScience/01-data/provenance/MelsIceCreamHabits.csv /c/Users/adm-cyril/Downloads/MelsIceCream/data.csv
 ```
 
 ## Agent instructions

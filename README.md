@@ -1,76 +1,61 @@
-# ReproducibleQuantitativeDataScience
+# Reproducible Quantitative Data Science
 
-A course prepared by Dr Melanie Ganz and Dr Cyril Pernet, with guest lecturers: Dr Robert Oostenveld, Dr Michael Hanke, Dr Nikola Stikov, and Dr Russ Poldrack. The course structure is over 5 days plus personal work: 2 days, course work, 2 days, course work, and 1 day with presentations.
+This instructor guide accompanies a postgraduate course developed by Melanie Ganz and Cyril Pernet with guest lecturers Robert Oostenveld, Michael Hanke, Nikola Stikov, Russ Poldrack and Rasmus Rindom Riise (Copenhagen University Library, Research Service). Students use their own research projects to practise documenting data, verifying analyses and sharing research outputs.
 
-**For teachers**: We expect students to join the course several months after starting their PhD allowing them to already have data and some code. This will allow them to apply the concepts developed to their own data and code. It is also expected to have a platform to interact with students via a 'wall' with notes.
+We run the course over three blocks, with two days on data, two on coding and analysis, and a final day on sharing and publishing. We leave several months between blocks so students can apply what they learn to their own projects. Each lecture can also be taught on its own. Choose a topic below to open its folder, or follow the [teaching instructions](TEACHING-INSTRUCTIONS.md) for our full schedule, preparation steps and coursework briefs.
 
-**For students**: During the course, active participation is expected. In session 1, we'll use [padlet](https://padlet.com/dashboard) to interact with each other (anonymous posting allowed) and also do group work. In session 2, we use GitHub (that you learn in session 1) to share code and review each other code. It is recommended to share something you are working on, but if you feel uncomfortable with that, prepare something to be shared/reviewed. In session 3, you must present in front of everybody. While it may feel uncomfortable, it is expected from any PhD student to be able to do so, and not just for this course. In general, there are no rights and wrongs in trying to improve reproducibility, it is only expected that you try given the conceptual and practical tools presented.
+## [Part 1 · Data](01-data/)
 
-## Part 1
+Students learn how to store, document and track study data from collection onwards. After this block, we ask them to write a 2–3 page report on their current practices, changes they could make and barriers they face. An example of course work that a student volunteered to share can be seen in the [coursework folder](01-data/coursework/Rasmus/). 
 
-### Day 1 - Data Collection and data storage
+| Topic folder | Lecture and teaching materials |
+| --- | --- |
+| [Definitions and origins](01-data/definitions_and_origins/) | Introduces reproducibility, replicability and generalizability and asks what makes a study difficult to reproduce. [Lecture slides](01-data/definitions_and_origins/1.01_Definitions%26Origins.pdf). |
+| [Storing data and code](01-data/naming_files/) | Covers data management and file organisation. The folder contains 14 empty example files with inconsistent names. Students can use the names themselves to infer which files belong together and propose a naming convention. [Lecture slides](01-data/naming_files/1.02_StoringData%26Code.pdf). |
+| [Data provenance](01-data/provenance/) | Students try to reproduce an analysis from the [notebook](01-data/provenance/ProvenanceInPractice.ipynb) and [ice cream dataset](01-data/provenance/MelsIceCreamHabits.csv). The folder includes a worked notebook and R and MATLAB solutions. [Lecture slides](01-data/provenance/1.03_DataProvenance.pdf). |
+| [Reproducibility is hard](01-data/reproducibility_case_studies/) | Uses research case studies to discuss where reproducibility breaks down and what students could change in their own studies. [Lecture slides](01-data/reproducibility_case_studies/1.04_ReproducibilityIsHard.pdf). |
+| [Protocols and preregistration](01-data/protocols_and_preregistration/) | Introduces protocol documentation, preregistration and registered reports. [Lecture slides](01-data/protocols_and_preregistration/1.05_Concepts%26Tools_doc%26preregistration.pdf). |
+| [Data privacy and ethics](01-data/data_privacy_and_ethics/) | Uses cases to discuss privacy, ethics and GDPR when working with human research data. [Lecture slides](01-data/data_privacy_and_ethics/1.06_Data%20PrivacyEthic%26GDPR.pdf). |
+| [Markdown for documentation](01-data/markdown/) | Students practise documenting a project using the [example Markdown file](01-data/markdown/MyFirstMarkdownFile.md) and accompanying images. [Lecture slides](01-data/markdown/1.07_Using_markdown_for_documentation.pdf). |
+| [Version control and social coding](01-data/version_control/) | Includes a [step-by-step Git exercise](01-data/version_control/README.md), a Markdown file to version, and [shell and Git reference sheets](01-data/version_control/resources/). [Lecture slides](01-data/version_control/1.08_VersionControl_Mkd_SocialCoding.pdf). |
 
-- Introduction to reproducibility: [Definitions and origins](https://github.com/CPernet/ReproducibleQuantitativeDataScience/blob/main/lecture_slides/1.01_Definitions%26Origins.pdf)
-- How do you store data on your computer? [Data structures and data naming](https://github.com/CPernet/ReproducibleQuantitativeDataScience/blob/main/lecture_slides/1.02_StoringData%26Code.pdf)
-- Data provenance: [keeping track of where data are coming from](https://github.com/CPernet/ReproducibleQuantitativeDataScience/blob/main/lecture_slides/1.03_DataProvenance.pdf)
-- [Reproducibility is hard](https://github.com/CPernet/ReproducibleQuantitativeDataScience/blob/main/lecture_slides/1.04_ReproducibilityIsHard.pdf): [case studies](http://www.practicereproducibleresearch.org/core-chapters/4-casestudies.html)
 
-### Day 2 - Reproducible designs, protocols and pre-registration
+## [Part 2 · Coding and analysis](02-coding-and-analysis/)
 
-- [Concepts and tools for protocol documentation, and study pre-registration](https://github.com/CPernet/ReproducibleQuantitativeDataScience/blob/main/lecture_slides/1.05_Concepts%26Tools_doc%26preregistration.pdf)
-- [Data Privacy, Ethic and GDPR](https://github.com/CPernet/ReproducibleQuantitativeDataScience/blob/main/lecture_slides/1.06_Ethic%26GDPR.pdf) - lecture and practical case reviews
-- [Using markdown](https://github.com/CPernet/ReproducibleQuantitativeDataScience/blob/main/lecture_slides/1.07_Using_markdown_for_documentation.pdf) see [cheat sheet](https://www.markdownguide.org/cheat-sheet/) for documentation - practical
-- [Version control and social coding with Git](https://github.com/CPernet/ReproducibleQuantitativeDataScience/blob/main/lecture_slides/1.08_VersionControl_Mkd_SocialCoding.pdf) see the [quick sheet](https://github.com/CPernet/Quicksheets/blob/main/git_github/git.mkd) and GitHub  -- people who know can pair wih newbies
+Students examine how choices in code, statistical methods and software environments affect an analysis. We include peer code review and ask students to prepare a 10-minute presentation on changes made across the first two blocks.
 
-*Please prepare before the course*:
+| Topic folder | Lecture and teaching materials |
+| --- | --- |
+| [Programming](02-coding-and-analysis/programming/) | Introduces programming and literate programming in the context of reproducible analyses. [Lecture slides](02-coding-and-analysis/programming/2.01_Programming.pdf). |
+| [Better coding](02-coding-and-analysis/better_coding/) | Covers coding practices and test design that students can apply when reviewing their own or a peer’s code. [Lecture slides](02-coding-and-analysis/better_coding/2.02_Better_coding.pdf). |
+| [Computational analysis methods](02-coding-and-analysis/computational_analysis_methods/) | Introduces permutation tests, bootstrap methods and cross-validation, and the different questions they address. [Lecture slides](02-coding-and-analysis/computational_analysis_methods/2.03_Computational_analysis_methods.pdf). |
+| [Agentic coding](02-coding-and-analysis/agentic_coding/) | Students specify an analysis and design tests for AI-generated code. The folder includes the [exercise instructions](02-coding-and-analysis/agentic_coding/create_basis.md) and [one possible solution](02-coding-and-analysis/agentic_coding/create_solution.md). [Lecture slides](02-coding-and-analysis/agentic_coding/2.04b_AI-assisted%20coding2026.pdf). |
+| [Understanding p-values](02-coding-and-analysis/p_values/) | A computational practical on interpreting p-values, available as a [Jupyter notebook](02-coding-and-analysis/p_values/p_values.ipynb) and a [MATLAB script](02-coding-and-analysis/p_values/p_values.m). |
+| [Hacking, HARKing and SHARKing](02-coding-and-analysis/hacking_harking_and_sharking/) | Examines how analysis and reporting decisions can distort research findings. [Lecture slides](02-coding-and-analysis/hacking_harking_and_sharking/2.06_Hacking_HARKing_and_SHARKING_your_research.pdf). |
+| [Computational reproducibility](02-coding-and-analysis/computational_reprod/) | The [tutorial](02-coding-and-analysis/computational_reprod/tutorial/) and [instructor guide](02-coding-and-analysis/computational_reprod/INSTRUCTOR_GUIDE.md) follow one analysis from Python requirements through uv to Docker. To teach it independently of agentic coding, start with the [supplied project, data and tests](02-coding-and-analysis/computational_reprod/stage-01-requirements/). [Lecture slides](02-coding-and-analysis/computational_reprod/2.07c_ComputationReproducibillity2026.pdf). |
 
-- install [git version control](https://git-scm.com/install/windows) on your machine
-- create an account on [GitHub](https://github.com/) if you do not have one
-- we recommend installing [GitHub desktop](https://desktop.github.com/download/). It usually also comes with git but we have seen some weird windows installation, so please check git bash is present on your machine
-- not mandatory, but recommended (also used in the next section), is to install [VSCode](https://code.visualstudio.com/download), open it and sign in your github account.
+## [Part 3 · Sharing and publishing](03-sharing-and-publishing/)
 
-### Course work
+Students consider which research outputs they can share and how readers and reviewers can assess a published result. In the full course, we finish with student presentations on the changes they implemented and those they still plan to make.
 
-Using your PhD research data, protocol, code, etc, write a report explaining from where you start, and which measures are already in place to increase reproducibility as per concepts presented during days 1 and 2. What measures can be taken to increase reproducibility and if any, why some cannot be implemented? (page count 2 to 3)
+| Topic folder | Lecture and teaching materials |
+| --- | --- |
+| [Data sharing](03-sharing-and-publishing/data_sharing/) | Follows research outputs from raw data to figures and considers what can be shared, with whom and under which licensing conditions. [Lecture slides](03-sharing-and-publishing/data_sharing/3.01_DataSharing.pdf). |
+| [Copyright and open access in publishing](03-sharing-and-publishing/copyright_and_open_access/) | Rasmus Rindom Riise follows an article from preprint to version of record and discusses how copyright transfer affects sharing and reuse in a PhD thesis. The lecture compares green, gold, hybrid and diamond open access and uses published articles to illustrate Creative Commons licences. [Lecture slides](03-sharing-and-publishing/copyright_and_open_access/Copyright%20and%20Open%20Access%20in%20publishing_23_11_26.pdf). |
+| [Reproducible publishing](03-sharing-and-publishing/reproducible_publishing/) | Explores how publications can present the evidence behind a result and how readers can engage with material beyond the article PDF. [Lecture slides](03-sharing-and-publishing/reproducible_publishing/3.03_ReproducibleScienceInPublications.pdf). |
+| [Peer review](03-sharing-and-publishing/peer_review/) | Introduces the history of peer review and opens a discussion of the strengths and limitations of current reviewing practices. [Lecture slides](03-sharing-and-publishing/peer_review/3.02_OpenPublishing.pdf). |
 
-## Part 2
+The [additional lectures](additional_lectures/) include the icebreaker and earlier slide versions. The [bibliography](literature/) is available in BibTeX, EndNote XML and CSV. See [curriculum versions](CURRICULUM-VERSIONS.md) for materials associated with each year.
 
-### Day 3 - Better coding
+## Prepare a cohort
 
-- [Programming](https://github.com/CPernet/ReproducibleQuantitativeDataScience/blob/main/lecture_slides/2.01_Programming.pdf)
-- [Good coding practices](https://github.com/CPernet/ReproducibleQuantitativeDataScience/blob/main/lecture_slides/2.02_Better_coding.pdf)
-- [An introduction to computational analysis methods](https://github.com/CPernet/ReproducibleQuantitativeDataScience/blob/main/lecture_slides/2.03_Computational_analysis_methods.pdf): permutation, bootstrap, cross-validation, out-of-sample generalization
-- Agentic coding. The lecture is inspited from [Russ&#39; Poldrack 2025 AI testing repo](https://zenodo.org/records/21455933)
-- Time to update your code - implement some of the practices discussed today using agentic coding, let's review each other work/discuss. Tip: don't forget to version control your code, makes it easier to see what the agent changes.
+1. Git clone locally and push as a new repository, such as the new student cohort cannot link to this repository. Typically, (a) TEACHING-INSTRUCTIONS.md become the new repository README.md (b) we remove lectures and push them one by one after the course, also editing the README.md. (c) Set your dates and submission route in the [report brief](01-data/coursework/ReadMe.md). That folder also contains a worked example that we usually do not share with students.  
+_Note, each PDF published here is the 'teacher' copy with details on exercises and answers. The front page links to the google doc that you can 'save as copy' and edit as needed and export as pdf for your students._ 
+2. Schedule the three teaching blocks several months apart so students can try changes in their own research between meetings. Ask students to use a project with data and code they can work on. 
+3. Send the relevant preparation section of the teaching instructions before each block. Set up a shared wall or document for group discussion on Days 1–2. For Days 3–4, work through the [agentic coding exercise](02-coding-and-analysis/agentic_coding/) and the [computational reproducibility instructor guide](02-coding-and-analysis/computational_reprod/INSTRUCTOR_GUIDE.md). The second practical reuses the ice cream analysis from the first and follows it through a virtual environment, a uv lockfile and a Docker container.
 
-*Please prepare before the course*:
+## Assess participation
 
-- Install python for [windows](https://www.python.org/downloads/) or [mac](https://www.python.org/downloads/macos/)
-- Install pip (package manager for python)
-- Install [VSCode](https://code.visualstudio.com/download), open it and sign into your github account.  Make sure agents are enabled in your VS Code settings. You can use Copilot for free by signing up for the [Copilot Free plan](https://github.com/settings/copilot/features) and get a monthly allowance of inline suggestions and AI credits. It helps to let VSCode run code in the terminal - depending on what admin rights you have - check [code.visualstudio.com/docs/terminal/shell-integration](https://code.visualstudio.com/docs/terminal/shell-integration).
+The course uses a pass/fail judgement based on active participation. The report, peer code review and final presentation give students opportunities to demonstrate that participation. In feedback, ask students to show changes they made, explain why it suits their project, and identify any changes they could only propose. Instructors adapting the course can adjust the assessment to local requirements.
 
-### Day 4 - Better analyses
-
-- Understanding p-values (see [notebook](https://github.com/CPernet/ReproducibleQuantitativeDataScience/tree/main/p_values))
-- [P-hacking](https://github.com/CPernet/ReproducibleQuantitativeDataScience/blob/main/lecture_slides/2.04_Hacking_HARKing_and_SHARKING_your_research.pdf) your data
-- Feedback on coursework and discuss further issues to make your PhD reproducible
-- [Computational reproducibility] the lecture is inpired by the 2023/2024/2025 lecture from Michael Hanke see his repository [here](https://files.inm7.de/mih/pres/talks/rdm_reproducibility_copenhagen2023.html) (lecture and practical all afternoon).
-- Time to update your code - implement environment control using agentic coding. Tip: VS code has a docker extension.
-
-*Please prepare before the course*:
-
-- [install docker on your own machine](https://docs.docker.com/engine/install/) so you can use a container and then build a container. For windows users, you need 1st to have the linux subsystem insalled (in power shell, type ``wsl-ext --install``)
-- [install uv](https://docs.astral.sh/uv/getting-started/installation/) this is a package managment + virtual environment that plays well with python
-
-### Course work
-
-Improve code you are using based on the concepts and tools reviewed over the 4 days: from version control and better inline documentation, to functionalization and modern computational statistics.  Make a 10 minutes presentation summarizing all of your course works and what measures you have taken to improve reproducibility in your PhD (including work from session 1).
-
-## Part 3
-
-### Day 5 - Data sharing
-
-- The ‘data’ cycle, [sharing from raw data to figures](https://github.com/CPernet/ReproducibleQuantitativeDataScience/blob/main/lecture_slides/3.01_DataSharing.pdf) - lecture
-- [Reproducible publishing](https://github.com/CPernet/ReproducibleQuantitativeDataScience/blob/main/lecture_slides/3.02_OpenPublishing.pdf) - [see example here](https://preprint.neurolibre.org/10.55458/neurolibre.00014/)
-- [Reviewing Peer review](https://github.com/CPernet/ReproducibleQuantitativeDataScience/blob/main/lecture_slides/3.02_OpenPublishing.pdf)
-
+Course materials are distributed under the [MIT License](LICENSE).

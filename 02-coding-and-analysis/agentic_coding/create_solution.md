@@ -45,7 +45,7 @@ A file with prefix as the input file name + suffix _results.tsv should be genera
 - Negative ice cream count values must be removed.
 - Output must inlude both model goodness and prediction accuracy.
 EOF
-cp /c/Users/adm-cyril/Downloads/ReproducibleQuantitativeDataScience/provenance/MelsIceCreamHabits.csv /c/Users/adm-cyril/Downloads/MelsIceCream/data.csv
+cp /c/Users/adm-cyril/Downloads/ReproducibleQuantitativeDataScience/01-data/provenance/MelsIceCreamHabits.csv /c/Users/adm-cyril/Downloads/MelsIceCream/data.csv
 ```
 
 ## Agent instructions
