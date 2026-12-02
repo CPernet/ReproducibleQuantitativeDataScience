@@ -58,4 +58,6 @@ _Note, each PDF published here is the 'teacher' copy with details on exercises a
 
 The course uses a pass/fail judgement based on active participation. The report, peer code review and final presentation give students opportunities to demonstrate that participation. In feedback, ask students to show changes they made, explain why it suits their project, and identify any changes they could only propose. Instructors adapting the course can adjust the assessment to local requirements.
 
-Course materials are distributed under the [MIT License](LICENSE).
+## Licensing
+
+The repository uses the [MIT License](LICENSE) for its code, including scripts and executable notebook examples. Lecture decks marked [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) may be shared and adapted with attribution. When sharing a deck or an adaptation, credit its authors, link to the licence and indicate any changes. Third-party figures and other separately credited material retain their own terms.
